@@ -1,0 +1,652 @@
+[
+    {
+        "name": "SIAKAD",
+        "module": "main-menu",
+        "slug": "main-menu",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 0,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "main-menu.dashboard",
+                "slug": "main-menu-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Sekolah",
+                "module": "main-menu.sekolah",
+                "slug": "main-menu-sekolah",
+                "type": "menu",
+                "icon": "mdi mdi-school-outline",
+                "url": null,
+                "location": "sidebar",
+                "order": 1,
+                "childrens": [
+                    {
+                        "name": "Profil Sekolah",
+                        "module": "main-menu.sekolah.profil",
+                        "slug": "main-menu-sekolah-profil",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/sekolah/profil",
+                        "location": "sidebar",
+                        "order": 0,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Tahun Ajaran",
+                        "module": "main-menu.sekolah.tahun-ajaran",
+                        "slug": "main-menu-sekolah-tahun-ajaran",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/sekolah/tahun-ajaran",
+                        "location": "sidebar",
+                        "order": 1,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Semester",
+                        "module": "main-menu.sekolah.semester",
+                        "slug": "main-menu-sekolah-semester",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/sekolah/semester",
+                        "location": "sidebar",
+                        "order": 2,
+                        "childrens": []
+                    }
+                ]
+            },
+            {
+                "name": "Master Data",
+                "module": "main-menu.data-master",
+                "slug": "main-menu-data-master",
+                "type": "menu",
+                "icon": "mdi mdi-database-outline",
+                "url": null,
+                "location": "sidebar",
+                "order": 2,
+                "childrens": [
+                    {
+                        "name": "Data Siswa",
+                        "module": "main-menu.data-master.siswa",
+                        "slug": "main-menu-data-master-siswa",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/data-master/siswa",
+                        "location": "sidebar",
+                        "order": 0,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Data Guru",
+                        "module": "main-menu.data-master.guru",
+                        "slug": "main-menu-data-master-guru",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/data-master/guru",
+                        "location": "sidebar",
+                        "order": 1,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Data Pegawai",
+                        "module": "main-menu.data-master.pegawai",
+                        "slug": "main-menu-data-master-pegawai",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/data-master/pegawai",
+                        "location": "sidebar",
+                        "order": 2,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Tingkat",
+                        "module": "main-menu.data-master.tingkat",
+                        "slug": "main-menu-data-master-tingkat",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/data-master/tingkat",
+                        "location": "sidebar",
+                        "order": 3,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Program Keahlian",
+                        "module": "main-menu.data-master.program-keahlian",
+                        "slug": "main-menu-data-master-program-keahlian",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/data-master/program-keahlian",
+                        "location": "sidebar",
+                        "order": 4,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Konsentrasi",
+                        "module": "main-menu.data-master.konsentrasi",
+                        "slug": "main-menu-data-master-konsentrasi",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/data-master/konsentrasi",
+                        "location": "sidebar",
+                        "order": 5,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Rombel",
+                        "module": "main-menu.data-master.rombel",
+                        "slug": "main-menu-data-master-rombel",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/data-master/rombel",
+                        "location": "sidebar",
+                        "order": 6,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Ruang Kelas",
+                        "module": "main-menu.data-master.kelas",
+                        "slug": "main-menu-data-master-kelas",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/data-master/kelas",
+                        "location": "sidebar",
+                        "order": 7,
+                        "childrens": []
+                    }
+                ]
+            },
+            {
+                "name": "Akademik",
+                "module": "main-menu.akademik.divider",
+                "slug": "main-menu-akademik-divider",
+                "type": "divider",
+                "icon": null,
+                "url": null,
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            },
+            {
+                "name": "Akademik",
+                "module": "main-menu.akademik",
+                "slug": "main-menu-akademik",
+                "type": "menu",
+                "icon": "mdi mdi-book-open-page-variant-outline",
+                "url": null,
+                "location": "sidebar",
+                "order": 4,
+                "childrens": [
+                    {
+                        "name": "Mata Pelajaran",
+                        "module": "main-menu.akademik.mata-pelajaran",
+                        "slug": "main-menu-akademik-mata-pelajaran",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/akademik/mata-pelajaran",
+                        "location": "sidebar",
+                        "order": 0,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Pengampu Mapel",
+                        "module": "main-menu.akademik.pengampu",
+                        "slug": "main-menu-akademik-pengampu",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/akademik/pengampu",
+                        "location": "sidebar",
+                        "order": 1,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Jadwal Pelajaran",
+                        "module": "main-menu.akademik.jadwal",
+                        "slug": "main-menu-akademik-jadwal",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/akademik/jadwal",
+                        "location": "sidebar",
+                        "order": 2,
+                        "childrens": []
+                    }
+                ]
+            },
+            {
+                "name": "Presensi",
+                "module": "main-menu.presensi",
+                "slug": "main-menu-presensi",
+                "type": "menu",
+                "icon": "mdi mdi-clipboard-check-outline",
+                "url": null,
+                "location": "sidebar",
+                "order": 5,
+                "childrens": [
+                    {
+                        "name": "Input Presensi",
+                        "module": "main-menu.presensi.input",
+                        "slug": "main-menu-presensi-input",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/presensi/input",
+                        "location": "sidebar",
+                        "order": 0,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Rekap Presensi",
+                        "module": "main-menu.presensi.rekap",
+                        "slug": "main-menu-presensi-rekap",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/presensi/rekap",
+                        "location": "sidebar",
+                        "order": 1,
+                        "childrens": []
+                    }
+                ]
+            },
+            {
+                "name": "Penilaian",
+                "module": "main-menu.penilaian",
+                "slug": "main-menu-penilaian",
+                "type": "menu",
+                "icon": "mdi mdi-file-document-edit-outline",
+                "url": null,
+                "location": "sidebar",
+                "order": 6,
+                "childrens": [
+                    {
+                        "name": "Komponen Nilai",
+                        "module": "main-menu.penilaian.komponen",
+                        "slug": "main-menu-penilaian-komponen",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/penilaian/komponen",
+                        "location": "sidebar",
+                        "order": 0,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Input Nilai",
+                        "module": "main-menu.penilaian.input-nilai",
+                        "slug": "main-menu-penilaian-input-nilai",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/penilaian/input-nilai",
+                        "location": "sidebar",
+                        "order": 1,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Rekap Nilai",
+                        "module": "main-menu.penilaian.rekap",
+                        "slug": "main-menu-penilaian-rekap",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/penilaian/rekap",
+                        "location": "sidebar",
+                        "order": 2,
+                        "childrens": []
+                    }
+                ]
+            },
+            {
+                "name": "Rapor",
+                "module": "main-menu.rapor",
+                "slug": "main-menu-rapor",
+                "type": "menu",
+                "icon": "mdi mdi-file-chart-outline",
+                "url": null,
+                "location": "sidebar",
+                "order": 7,
+                "childrens": [
+                    {
+                        "name": "Generate Rapor",
+                        "module": "main-menu.rapor.generate",
+                        "slug": "main-menu-rapor-generate",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/rapor/generate",
+                        "location": "sidebar",
+                        "order": 0,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Monitoring Rapor",
+                        "module": "main-menu.rapor.monitoring",
+                        "slug": "main-menu-rapor-monitoring",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/rapor/monitoring",
+                        "location": "sidebar",
+                        "order": 1,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Kenaikan Kelas",
+                        "module": "main-menu.rapor.kenaikan-kelas",
+                        "slug": "main-menu-rapor-kenaikan-kelas",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/rapor/kenaikan-kelas",
+                        "location": "sidebar",
+                        "order": 2,
+                        "childrens": []
+                    }
+                ]
+            },
+            {
+                "name": "Pengumuman",
+                "module": "main-menu.pengumuman",
+                "slug": "main-menu-pengumuman",
+                "type": "menu",
+                "icon": "mdi mdi-bullhorn-outline",
+                "url": null,
+                "location": "sidebar",
+                "order": 8,
+                "childrens": [
+                    {
+                        "name": "Daftar Pengumuman",
+                        "module": "main-menu.pengumuman.list",
+                        "slug": "main-menu-pengumuman-list",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/pengumuman/list",
+                        "location": "sidebar",
+                        "order": 0,
+                        "childrens": []
+                    }
+                ]
+            },
+            {
+                "name": "Settings",
+                "module": "main-menu.settings",
+                "slug": "main-menu-settings",
+                "type": "menu",
+                "icon": "mdi mdi-cog-outline",
+                "url": null,
+                "location": "sidebar",
+                "order": 9,
+                "childrens": [
+                    {
+                        "name": "System Setting",
+                        "module": "main-menu.settings.system-setting",
+                        "slug": "main-menu-settings-system-setting",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/settings/system-setting",
+                        "location": "sidebar",
+                        "order": 0,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Menu",
+                        "module": "main-menu.settings.menu",
+                        "slug": "main-menu-settings-menu",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/settings/menu",
+                        "location": "sidebar",
+                        "order": 1,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Menu Sorting",
+                        "module": "main-menu.settings.menu-sorting",
+                        "slug": "main-menu-settings-menu-sorting",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/settings/menu-sorting",
+                        "location": "sidebar",
+                        "order": 2,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Backup Database",
+                        "module": "main-menu.settings.backup",
+                        "slug": "main-menu-settings-backup",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/settings/backup",
+                        "location": "sidebar",
+                        "order": 3,
+                        "childrens": []
+                    }
+                ]
+            },
+            {
+                "name": "Users",
+                "module": "main-menu.users",
+                "slug": "main-menu-users",
+                "type": "menu",
+                "icon": "mdi mdi-account-multiple-outline",
+                "url": null,
+                "location": "sidebar",
+                "order": 10,
+                "childrens": [
+                    {
+                        "name": "User List",
+                        "module": "main-menu.users.user-list",
+                        "slug": "main-menu-users-user-list",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/users/user-list",
+                        "location": "sidebar",
+                        "order": 0,
+                        "childrens": []
+                    },
+                    {
+                        "name": "Role",
+                        "module": "main-menu.users.role",
+                        "slug": "main-menu-users-role",
+                        "type": "menu",
+                        "icon": "",
+                        "url": "/dashboard/users/role",
+                        "location": "sidebar",
+                        "order": 1,
+                        "childrens": []
+                    }
+                ]
+            },
+            {
+                "name": "Audit Log",
+                "module": "main-menu.audit-log",
+                "slug": "main-menu-audit-log",
+                "type": "menu",
+                "icon": "mdi mdi-history",
+                "url": "/dashboard/audit-log",
+                "location": "sidebar",
+                "order": 11,
+                "childrens": []
+            }
+        ]
+    },
+    {
+        "name": "Kesiswaan",
+        "module": "kesiswaan",
+        "slug": "kesiswaan",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 1,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "kesiswaan.dashboard",
+                "slug": "kesiswaan-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/kesiswaan/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "BK / Konseling",
+                "module": "kesiswaan.bk",
+                "slug": "kesiswaan-bk",
+                "type": "menu",
+                "icon": "mdi mdi-heart-outline",
+                "url": "/kesiswaan/bk",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Prestasi",
+                "module": "kesiswaan.prestasi",
+                "slug": "kesiswaan-prestasi",
+                "type": "menu",
+                "icon": "mdi mdi-trophy-outline",
+                "url": "/kesiswaan/prestasi",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Pelanggaran",
+                "module": "kesiswaan.pelanggaran",
+                "slug": "kesiswaan-pelanggaran",
+                "type": "menu",
+                "icon": "mdi mdi-alert-circle-outline",
+                "url": "/kesiswaan/pelanggaran",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            },
+            {
+                "name": "Ekstrakurikuler",
+                "module": "kesiswaan.ekskul",
+                "slug": "kesiswaan-ekskul",
+                "type": "menu",
+                "icon": "mdi mdi-run-fast",
+                "url": "/kesiswaan/ekskul",
+                "location": "sidebar",
+                "order": 4,
+                "childrens": []
+            }
+        ]
+    },
+    {
+        "name": "PKL / Prakerin",
+        "module": "pkl",
+        "slug": "pkl",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 2,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "pkl.dashboard",
+                "slug": "pkl-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/pkl/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Mitra Industri",
+                "module": "pkl.mitra-industri",
+                "slug": "pkl-mitra-industri",
+                "type": "menu",
+                "icon": "mdi mdi-factory",
+                "url": "/pkl/mitra-industri",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Periode PKL",
+                "module": "pkl.periode",
+                "slug": "pkl-periode",
+                "type": "menu",
+                "icon": "mdi mdi-calendar-range",
+                "url": "/pkl/periode",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Penempatan",
+                "module": "pkl.penempatan",
+                "slug": "pkl-penempatan",
+                "type": "menu",
+                "icon": "mdi mdi-account-group-outline",
+                "url": "/pkl/penempatan",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            },
+            {
+                "name": "Jurnal PKL",
+                "module": "pkl.jurnal",
+                "slug": "pkl-jurnal",
+                "type": "menu",
+                "icon": "mdi mdi-book-open-variant-outline",
+                "url": "/pkl/jurnal",
+                "location": "sidebar",
+                "order": 4,
+                "childrens": []
+            },
+            {
+                "name": "Penilaian PKL",
+                "module": "pkl.penilaian",
+                "slug": "pkl-penilaian",
+                "type": "menu",
+                "icon": "mdi mdi-file-document-edit-outline",
+                "url": "/pkl/penilaian",
+                "location": "sidebar",
+                "order": 5,
+                "childrens": []
+            },
+            {
+                "name": "Data Kejuruan",
+                "module": "pkl.kejuruan.divider",
+                "slug": "pkl-kejuruan-divider",
+                "type": "divider",
+                "icon": null,
+                "url": null,
+                "location": "sidebar",
+                "order": 6,
+                "childrens": []
+            },
+            {
+                "name": "Kompetensi",
+                "module": "pkl.kompetensi",
+                "slug": "pkl-kompetensi",
+                "type": "menu",
+                "icon": "mdi mdi-certificate-outline",
+                "url": "/pkl/kompetensi",
+                "location": "sidebar",
+                "order": 7,
+                "childrens": []
+            },
+            {
+                "name": "Sertifikasi",
+                "module": "pkl.sertifikasi",
+                "slug": "pkl-sertifikasi",
+                "type": "menu",
+                "icon": "mdi mdi-award",
+                "url": "/pkl/sertifikasi",
+                "location": "sidebar",
+                "order": 8,
+                "childrens": []
+            }
+        ]
+    }
+]

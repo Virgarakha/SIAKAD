@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /home/kaii/Products/SIAKAD/docs/ && echo \"---\" && ls -la /home/kaii/Products/SIAKAD/app/ && echo \"---\" && ls -la /home/kaii/Products/SIAKAD/database/seeders/)",
+      "Bash(cd /home/kaii/Products/SIAKAD && sed -i '/\\\\$table->softDeletes\\(\\);/d' database/migrations/2026_06_16_000001_create_schools_and_academic_periods.php database/migrations/2026_06_16_000002_create_people_tables.php database/migrations/2026_06_16_000003_create_academic_structure_tables.php database/migrations/2026_06_16_000004_create_academic_operation_tables.php database/migrations/2026_06_16_000005_create_student_affairs_smk_and_audit_tables.php)",
+      "Bash(cd /home/kaii/Products/SIAKAD && composer require spatie/laravel-permission --quiet 2>&1)"
+    ]
+  }
+}
