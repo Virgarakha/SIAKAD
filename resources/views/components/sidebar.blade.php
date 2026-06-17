@@ -9,7 +9,7 @@
     </div>
 
     {{-- Navigation --}}
-    <nav class="flex-1 overflow-y-auto px-3 py-4 space-y-0.5">
+    <nav class="flex-1 overflow-y-auto px-3 py-4 space-y-0.5 sidebar-scroll">
         @foreach ($sidebarData as $group)
             <div x-show="activeGroup === '{{ $group->slug }}'" x-cloak>
                 @foreach ($group->sidebarItems as $menu)
