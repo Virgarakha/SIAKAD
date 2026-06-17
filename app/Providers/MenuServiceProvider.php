@@ -84,14 +84,41 @@ class MenuServiceProvider extends ServiceProvider
         });
 
         View::composer('components.topbar', function ($view) {
-            $topbarGroups = DB::table('menus')
+            $allGroups = DB::table('menus')
                 ->where('type', 'group')
                 ->where('location', 'topbar')
                 ->where('is_active', true)
                 ->orderBy('order')
                 ->get();
 
-            $view->with('topbarGroups', $topbarGroups);
+            $standaloneTabs = $allGroups->where('topbar_group', null)->values();
+
+            $dropdownGroups = $allGroups
+                ->whereNotNull('topbar_group')
+                ->groupBy('topbar_group')
+                ->map(function ($groups, $label) {
+                    return (object) [
+                        'label' => $label,
+                        'items' => $groups->values(),
+                    ];
+                })
+                ->values();
+
+            $groupDashUrls = [];
+            foreach ($allGroups as $group) {
+                $firstSidebarItem = DB::table('menus')
+                    ->where('parent_id', $group->id)
+                    ->where('location', 'sidebar')
+                    ->where('is_active', true)
+                    ->orderBy('order')
+                    ->value('url');
+
+                $groupDashUrls[$group->slug] = $firstSidebarItem ?? '#';
+            }
+
+            $view->with('standaloneTabs', $standaloneTabs)
+                ->with('dropdownGroups', $dropdownGroups)
+                ->with('groupDashUrls', $groupDashUrls);
         });
     }
 }

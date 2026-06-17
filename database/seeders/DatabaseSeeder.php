@@ -15,12 +15,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             RolePermissionSeeder::class,
             MenuSeeder::class,
+            AdminUserSeeder::class,
         ]);
-
-        User::factory()->create([
-            'name' => 'Super Admin',
-            'email' => 'superadmin@siakad.test',
-            'password' => bcrypt('password'),
-        ])->assignRole('super_admin');
     }
 }

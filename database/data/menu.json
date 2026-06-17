@@ -648,5 +648,719 @@
                 "childrens": []
             }
         ]
+    },
+    {
+        "name": "Tracer",
+        "module": "tracer",
+        "slug": "tracer",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 3,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "tracer.dashboard",
+                "slug": "tracer-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/tracer/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Data Alumni",
+                "module": "tracer.alumni",
+                "slug": "tracer-alumni",
+                "type": "menu",
+                "icon": "mdi mdi-account-group-outline",
+                "url": "/tracer/alumni",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Daftar Tracer",
+                "module": "tracer.daftar",
+                "slug": "tracer-daftar",
+                "type": "menu",
+                "icon": "mdi mdi-clipboard-list-outline",
+                "url": "/tracer/daftar",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Kategori Tracer",
+                "module": "tracer.kategori",
+                "slug": "tracer-kategori",
+                "type": "menu",
+                "icon": "mdi mdi-tag-multiple-outline",
+                "url": "/tracer/kategori",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            },
+            {
+                "name": "Rekapitulasi",
+                "module": "tracer.rekap",
+                "slug": "tracer-rekap",
+                "type": "menu",
+                "icon": "mdi mdi-chart-bar",
+                "url": "/tracer/rekap",
+                "location": "sidebar",
+                "order": 4,
+                "childrens": []
+            }
+        ],
+        "topbar_group": "Karir & Alumni"
+    },
+    {
+        "name": "Kurikulum",
+        "module": "kurikulum",
+        "slug": "kurikulum",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 4,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "kurikulum.dashboard",
+                "slug": "kurikulum-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/kurikulum/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Struktur Kurikulum",
+                "module": "kurikulum.struktur",
+                "slug": "kurikulum-struktur",
+                "type": "menu",
+                "icon": "mdi mdi-file-tree-outline",
+                "url": "/kurikulum/struktur",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Alokasi Mapel",
+                "module": "kurikulum.alokasi-mapel",
+                "slug": "kurikulum-alokasi-mapel",
+                "type": "menu",
+                "icon": "mdi mdi-book-multiple-outline",
+                "url": "/kurikulum/alokasi-mapel",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Jam Pelajaran",
+                "module": "kurikulum.jam-pelajaran",
+                "slug": "kurikulum-jam-pelajaran",
+                "type": "menu",
+                "icon": "mdi mdi-clock-outline",
+                "url": "/kurikulum/jam-pelajaran",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            },
+            {
+                "name": "Kalender Akademik",
+                "module": "kurikulum.kalender",
+                "slug": "kurikulum-kalender",
+                "type": "menu",
+                "icon": "mdi mdi-calendar-month-outline",
+                "url": "/kurikulum/kalender",
+                "location": "sidebar",
+                "order": 4,
+                "childrens": []
+            }
+        ]
+    },
+    {
+        "name": "PPDB",
+        "module": "ppdb",
+        "slug": "ppdb",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 5,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "ppdb.dashboard",
+                "slug": "ppdb-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/ppdb/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Pendaftaran",
+                "module": "ppdb.pendaftaran",
+                "slug": "ppdb-pendaftaran",
+                "type": "menu",
+                "icon": "mdi mdi-clipboard-text-outline",
+                "url": "/ppdb/pendaftaran",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Data Calon Siswa",
+                "module": "ppdb.calon-siswa",
+                "slug": "ppdb-calon-siswa",
+                "type": "menu",
+                "icon": "mdi mdi-account-plus-outline",
+                "url": "/ppdb/calon-siswa",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Seleksi",
+                "module": "ppdb.seleksi",
+                "slug": "ppdb-seleksi",
+                "type": "menu",
+                "icon": "mdi mdi-filter-check-outline",
+                "url": "/ppdb/seleksi",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            },
+            {
+                "name": "Pengumuman",
+                "module": "ppdb.pengumuman",
+                "slug": "ppdb-pengumuman",
+                "type": "menu",
+                "icon": "mdi mdi-bullhorn-outline",
+                "url": "/ppdb/pengumuman",
+                "location": "sidebar",
+                "order": 4,
+                "childrens": []
+            },
+            {
+                "name": "Berkas",
+                "module": "ppdb.berkas",
+                "slug": "ppdb-berkas",
+                "type": "menu",
+                "icon": "mdi mdi-file-document-multiple-outline",
+                "url": "/ppdb/berkas",
+                "location": "sidebar",
+                "order": 5,
+                "childrens": []
+            }
+        ],
+        "topbar_group": "Penerimaan"
+    },
+    {
+        "name": "BKK",
+        "module": "bkk",
+        "slug": "bkk",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 6,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "bkk.dashboard",
+                "slug": "bkk-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/bkk/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Lowongan Kerja",
+                "module": "bkk.lowongan",
+                "slug": "bkk-lowongan",
+                "type": "menu",
+                "icon": "mdi mdi-briefcase-outline",
+                "url": "/bkk/lowongan",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Penyaluran Alumni",
+                "module": "bkk.penyaluran",
+                "slug": "bkk-penyaluran",
+                "type": "menu",
+                "icon": "mdi mdi-account-arrow-right-outline",
+                "url": "/bkk/penyaluran",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Perusahaan Mitra",
+                "module": "bkk.mitra",
+                "slug": "bkk-mitra",
+                "type": "menu",
+                "icon": "mdi mdi-domain",
+                "url": "/bkk/mitra",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            }
+        ],
+        "topbar_group": "Karir & Alumni"
+    },
+    {
+        "name": "Teaching Factory",
+        "module": "tefa",
+        "slug": "tefa",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 7,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "tefa.dashboard",
+                "slug": "tefa-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/tefa/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Unit Produksi",
+                "module": "tefa.unit-produksi",
+                "slug": "tefa-unit-produksi",
+                "type": "menu",
+                "icon": "mdi mdi-factory",
+                "url": "/tefa/unit-produksi",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Pesanan",
+                "module": "tefa.pesanan",
+                "slug": "tefa-pesanan",
+                "type": "menu",
+                "icon": "mdi mdi-cart-outline",
+                "url": "/tefa/pesanan",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Laporan",
+                "module": "tefa.laporan",
+                "slug": "tefa-laporan",
+                "type": "menu",
+                "icon": "mdi mdi-file-chart-outline",
+                "url": "/tefa/laporan",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            }
+        ],
+        "topbar_group": "Karir & Alumni"
+    },
+    {
+        "name": "E-Learning",
+        "module": "elearning",
+        "slug": "elearning",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 8,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "elearning.dashboard",
+                "slug": "elearning-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/elearning/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Kelas Online",
+                "module": "elearning.kelas",
+                "slug": "elearning-kelas",
+                "type": "menu",
+                "icon": "mdi mdi-google-classroom",
+                "url": "/elearning/kelas",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Materi",
+                "module": "elearning.materi",
+                "slug": "elearning-materi",
+                "type": "menu",
+                "icon": "mdi mdi-book-open-page-variant-outline",
+                "url": "/elearning/materi",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Tugas",
+                "module": "elearning.tugas",
+                "slug": "elearning-tugas",
+                "type": "menu",
+                "icon": "mdi mdi-clipboard-check-outline",
+                "url": "/elearning/tugas",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            },
+            {
+                "name": "Quiz",
+                "module": "elearning.quiz",
+                "slug": "elearning-quiz",
+                "type": "menu",
+                "icon": "mdi mdi-head-lightbulb-outline",
+                "url": "/elearning/quiz",
+                "location": "sidebar",
+                "order": 4,
+                "childrens": []
+            }
+        ],
+        "topbar_group": "Akademik"
+    },
+    {
+        "name": "Perpustakaan",
+        "module": "perpustakaan",
+        "slug": "perpustakaan",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 9,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "perpustakaan.dashboard",
+                "slug": "perpustakaan-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/perpustakaan/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Katalog Buku",
+                "module": "perpustakaan.katalog",
+                "slug": "perpustakaan-katalog",
+                "type": "menu",
+                "icon": "mdi mdi-book-multiple-outline",
+                "url": "/perpustakaan/katalog",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Peminjaman",
+                "module": "perpustakaan.peminjaman",
+                "slug": "perpustakaan-peminjaman",
+                "type": "menu",
+                "icon": "mdi mdi-book-arrow-right-outline",
+                "url": "/perpustakaan/peminjaman",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Pengembalian",
+                "module": "perpustakaan.pengembalian",
+                "slug": "perpustakaan-pengembalian",
+                "type": "menu",
+                "icon": "mdi mdi-book-arrow-left-outline",
+                "url": "/perpustakaan/pengembalian",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            },
+            {
+                "name": "Anggota",
+                "module": "perpustakaan.anggota",
+                "slug": "perpustakaan-anggota",
+                "type": "menu",
+                "icon": "mdi mdi-account-group-outline",
+                "url": "/perpustakaan/anggota",
+                "location": "sidebar",
+                "order": 4,
+                "childrens": []
+            }
+        ],
+        "topbar_group": "Akademik"
+    },
+    {
+        "name": "CBT",
+        "module": "cbt",
+        "slug": "cbt",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 10,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "cbt.dashboard",
+                "slug": "cbt-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/cbt/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Bank Soal",
+                "module": "cbt.bank-soal",
+                "slug": "cbt-bank-soal",
+                "type": "menu",
+                "icon": "mdi mdi-database-outline",
+                "url": "/cbt/bank-soal",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Jadwal Ujian",
+                "module": "cbt.jadwal-ujian",
+                "slug": "cbt-jadwal-ujian",
+                "type": "menu",
+                "icon": "mdi mdi-calendar-clock-outline",
+                "url": "/cbt/jadwal-ujian",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Hasil Ujian",
+                "module": "cbt.hasil",
+                "slug": "cbt-hasil",
+                "type": "menu",
+                "icon": "mdi mdi-chart-box-outline",
+                "url": "/cbt/hasil",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            }
+        ],
+        "topbar_group": "Akademik"
+    },
+    {
+        "name": "Keuangan",
+        "module": "keuangan",
+        "slug": "keuangan",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 11,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "keuangan.dashboard",
+                "slug": "keuangan-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/keuangan/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "SPP",
+                "module": "keuangan.spp",
+                "slug": "keuangan-spp",
+                "type": "menu",
+                "icon": "mdi mdi-cash-multiple",
+                "url": "/keuangan/spp",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "BOS",
+                "module": "keuangan.bos",
+                "slug": "keuangan-bos",
+                "type": "menu",
+                "icon": "mdi mdi-bank-outline",
+                "url": "/keuangan/bos",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Tagihan",
+                "module": "keuangan.tagihan",
+                "slug": "keuangan-tagihan",
+                "type": "menu",
+                "icon": "mdi mdi-receipt-text-outline",
+                "url": "/keuangan/tagihan",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            },
+            {
+                "name": "Laporan",
+                "module": "keuangan.laporan",
+                "slug": "keuangan-laporan",
+                "type": "menu",
+                "icon": "mdi mdi-file-chart-outline",
+                "url": "/keuangan/laporan",
+                "location": "sidebar",
+                "order": 4,
+                "childrens": []
+            }
+        ],
+        "topbar_group": "Operasional"
+    },
+    {
+        "name": "Sarpras",
+        "module": "sarpras",
+        "slug": "sarpras",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 12,
+        "childrens": [
+            {
+                "name": "Dashboard",
+                "module": "sarpras.dashboard",
+                "slug": "sarpras-dashboard",
+                "type": "menu",
+                "icon": "mdi mdi-home-assistant",
+                "url": "/sarpras/dashboard",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Inventaris",
+                "module": "sarpras.inventaris",
+                "slug": "sarpras-inventaris",
+                "type": "menu",
+                "icon": "mdi mdi-package-variant-closed",
+                "url": "/sarpras/inventaris",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Pemeliharaan",
+                "module": "sarpras.pemeliharaan",
+                "slug": "sarpras-pemeliharaan",
+                "type": "menu",
+                "icon": "mdi mdi-wrench-outline",
+                "url": "/sarpras/pemeliharaan",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Peminjaman",
+                "module": "sarpras.peminjaman",
+                "slug": "sarpras-peminjaman",
+                "type": "menu",
+                "icon": "mdi mdi-hand-back-right-outline",
+                "url": "/sarpras/peminjaman",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            },
+            {
+                "name": "Laporan",
+                "module": "sarpras.laporan",
+                "slug": "sarpras-laporan",
+                "type": "menu",
+                "icon": "mdi mdi-file-chart-outline",
+                "url": "/sarpras/laporan",
+                "location": "sidebar",
+                "order": 4,
+                "childrens": []
+            }
+        ],
+        "topbar_group": "Operasional"
+    },
+    {
+        "name": "Jadwal",
+        "module": "jadwal",
+        "slug": "jadwal",
+        "type": "group",
+        "icon": null,
+        "url": null,
+        "location": "topbar",
+        "order": 13,
+        "childrens": [
+            {
+                "name": "Jadwal Pelajaran",
+                "module": "jadwal.pelajaran",
+                "slug": "jadwal-pelajaran",
+                "type": "menu",
+                "icon": "mdi mdi-timetable",
+                "url": "/jadwal/pelajaran",
+                "location": "sidebar",
+                "order": 0,
+                "childrens": []
+            },
+            {
+                "name": "Jadwal Ujian",
+                "module": "jadwal.ujian",
+                "slug": "jadwal-ujian",
+                "type": "menu",
+                "icon": "mdi mdi-calendar-check-outline",
+                "url": "/jadwal/ujian",
+                "location": "sidebar",
+                "order": 1,
+                "childrens": []
+            },
+            {
+                "name": "Kegiatan Sekolah",
+                "module": "jadwal.kegiatan",
+                "slug": "jadwal-kegiatan",
+                "type": "menu",
+                "icon": "mdi mdi-calendar-star-outline",
+                "url": "/jadwal/kegiatan",
+                "location": "sidebar",
+                "order": 2,
+                "childrens": []
+            },
+            {
+                "name": "Piket Guru",
+                "module": "jadwal.piket",
+                "slug": "jadwal-piket",
+                "type": "menu",
+                "icon": "mdi mdi-account-tie-outline",
+                "url": "/jadwal/piket",
+                "location": "sidebar",
+                "order": 3,
+                "childrens": []
+            }
+        ],
+        "topbar_group": "Akademik"
     }
 ]

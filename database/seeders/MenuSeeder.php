@@ -30,6 +30,7 @@ class MenuSeeder extends Seeder
             'icon' => $item['icon'] ?? null,
             'url' => $item['url'] ?? null,
             'location' => $item['location'],
+            'topbar_group' => $item['topbar_group'] ?? null,
             'order' => $item['order'],
             'is_active' => true,
             'created_at' => now(),
